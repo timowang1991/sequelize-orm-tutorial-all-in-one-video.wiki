@@ -1,5 +1,7 @@
 Welcome to the sequelize-orm-tutorial-all-in-one-video wiki!
 
+original tutorial link: https://www.youtube.com/watch?v=3qlnR9hK-lQ
+
 # Useful commands
 ```
    0 npx sequelize init
